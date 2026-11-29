@@ -5084,6 +5084,86 @@
   "imageKey": "AirTag1,1"
  },
  {
+  "name": "Apple HomeView",
+  "identifier": [
+   "HomeAccessory17,1"
+  ],
+  "soc": "A18",
+  "cpid": "0x8140",
+  "arch": "arm64e",
+  "type": "Apple HomeView",
+  "board": [
+   "J490AP"
+  ],
+  "bdid": "0x02",
+  "model": [
+   "A3218"
+  ],
+  "released": "2026-11-13",
+  "colors": [
+   {
+    "name": "Rose Pink",
+    "hex": "E5D4D2",
+    "released": "2026-11-13",
+    "key": "Rose Pink"
+   },
+   {
+    "name": "Silver",
+    "hex": "E3E4E5",
+    "released": "2026-11-13",
+    "key": "Silver"
+   },
+   {
+    "name": "Space Gray",
+    "hex": "B4B4B8",
+    "released": "2026-11-13",
+    "key": "Space Gray"
+   },
+   {
+    "name": "Starlight",
+    "hex": "EBE1D5",
+    "released": "2026-11-13",
+    "key": "Starlight"
+   }
+  ],
+  "key": "HomeAccessory17,1",
+  "imageKey": "HomeAccessory17,1"
+ },
+ {
+  "name": "Apple HomeView (Wall Mounted)",
+  "identifier": [
+   "HomeAccessory17,2"
+  ],
+  "soc": "A18",
+  "cpid": "0x8140",
+  "arch": "arm64e",
+  "type": "Apple HomeView",
+  "board": [
+   "J491AP"
+  ],
+  "bdid": "0x06",
+  "model": [
+   "A3300"
+  ],
+  "released": "2026-11-13",
+  "colors": [
+   {
+    "name": "Silver",
+    "hex": "E3E4E5",
+    "released": "2026-11-13",
+    "key": "Silver"
+   },
+   {
+    "name": "Space Gray",
+    "hex": "B4B4B8",
+    "released": "2026-11-13",
+    "key": "Space Gray"
+   }
+  ],
+  "key": "HomeAccessory17,2",
+  "imageKey": "HomeAccessory17,2"
+ },
+ {
   "name": "Apple Pencil (1st generation)",
   "soc": "STML151UCY6",
   "arch": "armv7",
@@ -12870,6 +12950,18 @@
   "name": "Beats Tour (1st generation)",
   "type": "Beats Earbuds",
   "released": "2008-12-11",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -12882,22 +12974,17 @@
   "model": [
    "A1677"
   ],
+  "colors": [
+   {
+    "name": "Flash Blue",
+    "hex": "0093D6",
+    "key": "Flash Blue"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "Beats Tour 2.5",
   "imageKey": "Beats Tour 2.5"
- },
- {
-  "name": "Beats Tour² MCM Edition",
-  "key": "Beats Tour2 MCM Edition",
-  "type": "Beats Earbuds",
-  "model": [
-   "A1677"
-  ],
-  "released": "2015-06-01",
-  "board": [],
-  "identifier": [],
-  "imageKey": "Beats Tour2 MCM Edition"
  },
  {
   "name": "Beats Tour²",
@@ -12906,7 +12993,42 @@
   "model": [
    "A1677"
   ],
-  "released": "2013-06-28",
+  "released": [
+   "2013-06-28",
+   "2015-06"
+  ],
+  "colors": [
+   {
+    "name": "Black and Gold - MCM Edition",
+    "hex": [
+     "656162",
+     "EADF9D"
+    ],
+    "released": "2015-06",
+    "key": "Black and Gold - MCM Edition"
+   },
+   {
+    "name": "Black",
+    "hex": "000000",
+    "released": "2013-06-28",
+    "key": "Black"
+   },
+   {
+    "name": "Red",
+    "hex": "B22122",
+    "key": "Red"
+   },
+   {
+    "name": "Titanium",
+    "hex": "7A7773",
+    "key": "Titanium"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "board": [],
   "identifier": [],
   "imageKey": "Beats Tour2"
@@ -13119,24 +13241,36 @@
   "imageKey": "Heartbeats (2nd generation)"
  },
  {
-  "name": "Powerbeats (1st generation) Lebron James Edition",
-  "type": "Beats Earbuds",
-  "released": "2013-06-25",
-  "model": [],
-  "board": [],
-  "identifier": [],
-  "key": "Powerbeats (1st generation) Lebron James Edition",
-  "imageKey": "Powerbeats (1st generation) Lebron James Edition"
- },
- {
   "name": "Powerbeats (1st generation)",
   "type": "Beats Earbuds",
-  "released": "2010-09-29",
+  "released": [
+   "2010-09-29",
+   "2013"
+  ],
   "colors": [
+   {
+    "name": "Gold - LeBron James Edition",
+    "hex": "D3AD5F",
+    "released": "2013",
+    "key": "Gold - LeBron James Edition"
+   },
    {
     "name": "Black",
     "hex": "000000",
+    "released": "2010-09-29",
     "key": "Black"
+   },
+   {
+    "name": "Red",
+    "hex": "CC0000",
+    "released": "2010-09-29",
+    "key": "Red"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "released": "2010-09-29",
+    "key": "White"
    },
    {
     "name": "Gold",
@@ -13157,16 +13291,6 @@
     "name": "Neon Pink",
     "hex": "FF4290",
     "key": "Neon Pink"
-   },
-   {
-    "name": "Red",
-    "hex": "CC0000",
-    "key": "Red"
-   },
-   {
-    "name": "White",
-    "hex": "FFFFFF",
-    "key": "White"
    }
   ],
   "model": [],
@@ -14117,6 +14241,28 @@
    "B0548"
   ],
   "released": "2015-01-06",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "Blue",
+    "hex": "333399",
+    "key": "Blue"
+   },
+   {
+    "name": "Red",
+    "hex": "CC0000",
+    "key": "Red"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "board": [],
   "identifier": [],
   "imageKey": "Powerbeats2"
@@ -14704,29 +14850,29 @@
   "imageKey": "Beats EP"
  },
  {
-  "name": "Beats Executive colette Edition",
-  "type": "Beats Headphones",
-  "released": "2013-05-07",
-  "model": [],
-  "board": [],
-  "identifier": [],
-  "key": "Beats Executive colette Edition",
-  "imageKey": "Beats Executive colette Edition"
- },
- {
   "name": "Beats Executive",
   "type": "Beats Headphones",
-  "released": "2012-10-16",
+  "released": [
+   "2012-10-16",
+   "2013-05"
+  ],
   "colors": [
    {
-    "name": "Black",
+    "name": "Black and Blue - colette Edition",
     "hex": "000000",
-    "key": "Black"
+    "released": "2013-05",
+    "key": "Black and Blue - colette Edition"
    },
    {
     "name": "Silver",
     "hex": "404040",
+    "released": "2012-10-16",
     "key": "Silver"
+   },
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
    }
   ],
   "model": [],
@@ -14739,6 +14885,48 @@
   "name": "Beats Mixr",
   "type": "Beats Headphones",
   "released": "2012-01-12",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "333333",
+    "key": "Black"
+   },
+   {
+    "name": "Neon Blue",
+    "hex": "09B7E2",
+    "key": "Neon Blue"
+   },
+   {
+    "name": "Neon Green",
+    "hex": "47DC4D",
+    "key": "Neon Green"
+   },
+   {
+    "name": "Neon Orange",
+    "hex": "FF721B",
+    "key": "Neon Orange"
+   },
+   {
+    "name": "Neon Pink",
+    "hex": "FF4290",
+    "key": "Neon Pink"
+   },
+   {
+    "name": "Neon Yellow",
+    "hex": "E7F232",
+    "key": "Neon Yellow"
+   },
+   {
+    "name": "Red",
+    "hex": "CC0000",
+    "key": "Red"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -15542,151 +15730,126 @@
   "imageKey": "Beats Studio (1st generation)"
  },
  {
-  "name": "Beats Studio (2nd generation) Chief Keef Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0500"
-  ],
-  "released": "2013-06-01",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio (2nd generation) Chief Keef Edition",
-  "imageKey": "Beats Studio (2nd generation) Chief Keef Edition"
- },
- {
   "name": "Beats Studio (2nd generation)",
   "type": "Beats Headphones",
   "model": [
    "B0500"
   ],
   "released": "2013",
+  "colors": [
+   {
+    "name": "Blue-Red",
+    "hex": [
+     "011341",
+     "CC0000"
+    ],
+    "released": "2014",
+    "key": "Blue-Red"
+   },
+   {
+    "name": "Matte Black-Green",
+    "hex": [
+     "161616",
+     "008442"
+    ],
+    "released": "2014",
+    "key": "Matte Black-Green"
+   },
+   {
+    "name": "Matte Black-Red",
+    "hex": [
+     "232323",
+     "CC0000"
+    ],
+    "released": "2014",
+    "key": "Matte Black-Red"
+   },
+   {
+    "name": "Snarkitecture Edition",
+    "hex": "FFFFFF",
+    "released": "2014",
+    "key": "Snarkitecture Edition"
+   },
+   {
+    "name": "White-Red",
+    "hex": [
+     "FFFFFF",
+     "B10B19"
+    ],
+    "released": "2014",
+    "key": "White-Red"
+   },
+   {
+    "name": "Alexander Wang Edition",
+    "hex": [
+     "0D0D0D",
+     "CDB679"
+    ],
+    "key": "Alexander Wang Edition"
+   },
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "Blue",
+    "hex": "0A4491",
+    "key": "Blue"
+   },
+   {
+    "name": "Champagne",
+    "hex": "B3A193",
+    "key": "Champagne"
+   },
+   {
+    "name": "Matte Black",
+    "hex": "161616",
+    "key": "Matte Black"
+   },
+   {
+    "name": "Metallic Sky",
+    "hex": "697680",
+    "key": "Metallic Sky"
+   },
+   {
+    "name": "Orange",
+    "hex": "FF721B",
+    "key": "Orange"
+   },
+   {
+    "name": "Pink",
+    "hex": "F64883",
+    "key": "Pink"
+   },
+   {
+    "name": "Red",
+    "hex": "CC0000",
+    "key": "Red"
+   },
+   {
+    "name": "Titanium",
+    "hex": "7A7773",
+    "key": "Titanium"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   },
+   {
+    "name": "Yellow-White",
+    "hex": [
+     "FFD400",
+     "FFFFFF"
+    ],
+    "key": "Yellow-White"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "Beats Studio (2nd generation)",
   "imageKey": "Beats Studio (2nd generation)"
- },
- {
-  "name": "Beats Studio Wireless Alexander Wang Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": [
-   "2013-12-23",
-   "2016-12"
-  ],
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Alexander Wang Edition",
-  "imageKey": "Beats Studio Wireless Alexander Wang Edition"
- },
- {
-  "name": "Beats Studio Wireless Balmain Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2017-07-19",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Balmain Edition",
-  "imageKey": "Beats Studio Wireless Balmain Edition"
- },
- {
-  "name": "Beats Studio Wireless Ellen Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2013-12",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Ellen Edition",
-  "imageKey": "Beats Studio Wireless Ellen Edition"
- },
- {
-  "name": "Beats Studio Wireless Gloss Gold Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2015-01-13",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Gloss Gold Edition",
-  "imageKey": "Beats Studio Wireless Gloss Gold Edition"
- },
- {
-  "name": "Beats Studio Wireless KITH Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2015-11-27",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless KITH Edition",
-  "imageKey": "Beats Studio Wireless KITH Edition"
- },
- {
-  "name": "Beats Studio Wireless MCM Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2015-06-01",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless MCM Edition",
-  "imageKey": "Beats Studio Wireless MCM Edition"
- },
- {
-  "name": "Beats Studio Wireless Pigalle Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2015-12-11",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Pigalle Edition",
-  "imageKey": "Beats Studio Wireless Pigalle Edition"
- },
- {
-  "name": "Beats Studio Wireless Snarkitecture Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2014-05-29",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Snarkitecture Edition",
-  "imageKey": "Beats Studio Wireless Snarkitecture Edition"
- },
- {
-  "name": "Beats Studio Wireless UNKNWN Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2013-11-01",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless UNKNWN Edition",
-  "imageKey": "Beats Studio Wireless UNKNWN Edition"
- },
- {
-  "name": "Beats Studio Wireless Unity Edition",
-  "type": "Beats Headphones",
-  "model": [
-   "B0501"
-  ],
-  "released": "2016-08-03",
-  "board": [],
-  "identifier": [],
-  "key": "Beats Studio Wireless Unity Edition",
-  "imageKey": "Beats Studio Wireless Unity Edition"
  },
  {
   "name": "Beats Studio Wireless",
@@ -15697,7 +15860,275 @@
   "model": [
    "B0501"
   ],
-  "released": "2013",
+  "released": [
+   "2013-12",
+   "2015",
+   "2016-08",
+   "2016-12",
+   "2017-07-19"
+  ],
+  "colors": [
+   {
+    "name": "Safari - Balmain Edition",
+    "hex": "DFB390",
+    "released": "2017-07-19",
+    "key": "Safari - Balmain Edition"
+   },
+   {
+    "name": "Dove Gray - Alexander Wang Edition",
+    "hex": "6D7172",
+    "released": "2016-12",
+    "key": "Dove Gray - Alexander Wang Edition"
+   },
+   {
+    "name": "Brazil - Unity Edition",
+    "hex": [
+     "027F26",
+     "FFD200"
+    ],
+    "released": "2016-08",
+    "key": "Brazil - Unity Edition"
+   },
+   {
+    "name": "Canada - Unity Edition",
+    "hex": [
+     "BF252A",
+     "CECECE"
+    ],
+    "released": "2016-08",
+    "key": "Canada - Unity Edition"
+   },
+   {
+    "name": "China - Unity Edition",
+    "hex": [
+     "C0141B",
+     "FEDC33"
+    ],
+    "released": "2016-08",
+    "key": "China - Unity Edition"
+   },
+   {
+    "name": "France - Unity Edition",
+    "hex": [
+     "262F74",
+     "CA1218"
+    ],
+    "released": "2016-08",
+    "key": "France - Unity Edition"
+   },
+   {
+    "name": "Germany - Unity Edition",
+    "hex": [
+     "D52C21",
+     "F5C203"
+    ],
+    "released": "2016-08",
+    "key": "Germany - Unity Edition"
+   },
+   {
+    "name": "Japan - Unity Edition",
+    "hex": [
+     "F1F1F1",
+     "C1151B"
+    ],
+    "released": "2016-08",
+    "key": "Japan - Unity Edition"
+   },
+   {
+    "name": "Mexico - Unity Edition",
+    "hex": [
+     "01623D",
+     "D0D0D0"
+    ],
+    "released": "2016-08",
+    "key": "Mexico - Unity Edition"
+   },
+   {
+    "name": "Netherlands - Unity Edition",
+    "hex": [
+     "F95800"
+    ],
+    "released": "2016-08",
+    "key": "Netherlands - Unity Edition"
+   },
+   {
+    "name": "UK - Unity Edition",
+    "hex": [
+     "0E1F3F",
+     "C6444A"
+    ],
+    "released": "2016-08",
+    "key": "UK - Unity Edition"
+   },
+   {
+    "name": "USA - Unity Edition",
+    "hex": [
+     "0C1F40",
+     "C00C15"
+    ],
+    "released": "2016-08",
+    "key": "USA - Unity Edition"
+   },
+   {
+    "name": "Pigalle Edition",
+    "hex": [
+     "000000",
+     "FFFFFF"
+    ],
+    "released": "2015-12-11",
+    "key": "Pigalle Edition"
+   },
+   {
+    "name": "2015 All-Star Game - MLB Edition",
+    "hex": [
+     "AA1925",
+     "DC3038"
+    ],
+    "released": "2015-07-07",
+    "key": "2015 All-Star Game - MLB Edition"
+   },
+   {
+    "name": "Boston Red Sox - MLB Edition",
+    "hex": [
+     "102C49",
+     "B82130"
+    ],
+    "released": "2015-07-07",
+    "key": "Boston Red Sox - MLB Edition"
+   },
+   {
+    "name": "Chicago Cubs - MLB Edition",
+    "hex": [
+     "F4F4F4",
+     "153457"
+    ],
+    "released": "2015-07-07",
+    "key": "Chicago Cubs - MLB Edition"
+   },
+   {
+    "name": "Los Angeles Dodgers - MLB Edition",
+    "hex": [
+     "123D68",
+     "ECEFF1"
+    ],
+    "released": "2015-07-07",
+    "key": "Los Angeles Dodgers - MLB Edition"
+   },
+   {
+    "name": "New York Yankees - MLB Edition",
+    "hex": [
+     "F5F5F5",
+     "102943"
+    ],
+    "released": "2015-07-07",
+    "key": "New York Yankees - MLB Edition"
+   },
+   {
+    "name": "San Francisco Giants - MLB Edition",
+    "hex": [
+     "252323",
+     "BA5028"
+    ],
+    "released": "2015-07-07",
+    "key": "San Francisco Giants - MLB Edition"
+   },
+   {
+    "name": "Gloss Gold",
+    "hex": "EAD6A4",
+    "released": "2015",
+    "key": "Gloss Gold"
+   },
+   {
+    "name": "Snarkitecture Edition",
+    "hex": "FFFFFF",
+    "released": "2014-05-29",
+    "key": "Snarkitecture Edition"
+   },
+   {
+    "name": "Ellen Edition",
+    "hex": "33A5C1",
+    "released": "2013-12",
+    "key": "Ellen Edition"
+   },
+   {
+    "name": "Gloss Black",
+    "hex": "000000",
+    "released": "2013-12",
+    "key": "Gloss Black"
+   },
+   {
+    "name": "Matte Black",
+    "hex": "161616",
+    "released": "2013-12",
+    "key": "Matte Black"
+   },
+   {
+    "name": "Titanium",
+    "hex": "7A7773",
+    "released": "2013-12",
+    "key": "Titanium"
+   },
+   {
+    "name": "UNKNWN Edition",
+    "hex": "7A7773",
+    "released": "2013-11-01",
+    "key": "UNKNWN Edition"
+   },
+   {
+    "name": "Blue",
+    "hex": "0A4491",
+    "key": "Blue"
+   },
+   {
+    "name": "City Never Sleeps - KITH Edition",
+    "hex": "1E2B46",
+    "key": "City Never Sleeps - KITH Edition"
+   },
+   {
+    "name": "Gloss White",
+    "hex": "FFFFFF",
+    "key": "Gloss White"
+   },
+   {
+    "name": "Gold",
+    "hex": "D0AE90",
+    "key": "Gold"
+   },
+   {
+    "name": "Khaki - Balmain Edition",
+    "hex": [
+     "6E603B",
+     "B19769"
+    ],
+    "key": "Khaki - Balmain Edition"
+   },
+   {
+    "name": "MCM Edition",
+    "hex": [
+     "2B2B2D",
+     "D88A5D"
+    ],
+    "key": "MCM Edition"
+   },
+   {
+    "name": "Metallic Sky",
+    "hex": "949397",
+    "key": "Metallic Sky"
+   },
+   {
+    "name": "Neymar Jr. Edition",
+    "hex": [
+     "192325",
+     "353C43"
+    ],
+    "key": "Neymar Jr. Edition"
+   },
+   {
+    "name": "Red",
+    "hex": "CC0000",
+    "key": "Red"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "Beats Studio Wireless",
@@ -15706,6 +16137,18 @@
  {
   "name": "Beats Wireless 1.5",
   "type": "Beats Headphones",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -15715,6 +16158,38 @@
  {
   "name": "Beats Wireless",
   "type": "Beats Headphones",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "Blue",
+    "hex": "012062",
+    "key": "Blue"
+   },
+   {
+    "name": "Light Blue",
+    "hex": "33A5C1",
+    "key": "Light Blue"
+   },
+   {
+    "name": "Red",
+    "hex": "A40B03",
+    "key": "Red"
+   },
+   {
+    "name": "Silver",
+    "hex": "999999",
+    "key": "Silver"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -16112,44 +16587,6 @@
   "imageKey": "BeatsSolo4,1"
  },
  {
-  "name": "Beats Solo Pro Eastside Golf Edition",
-  "identifier": [
-   "BeatsSoloPro1,1",
-   "Solo2,1",
-   "Device1,8204"
-  ],
-  "key": "BeatsSoloPro1,1-eastside",
-  "soc": "H1",
-  "type": "Beats Headphones",
-  "board": [
-   "B419AP"
-  ],
-  "model": [
-   "A1881"
-  ],
-  "released": "2022-02-28",
-  "imageKey": "BeatsSoloPro1,1-eastside"
- },
- {
-  "name": "Beats Solo Pro Verdy Edition",
-  "identifier": [
-   "BeatsSoloPro1,1",
-   "Solo2,1",
-   "Device1,8204"
-  ],
-  "key": "BeatsSoloPro1,1-verdy",
-  "soc": "H1",
-  "type": "Beats Headphones",
-  "board": [
-   "B419AP"
-  ],
-  "model": [
-   "A1881"
-  ],
-  "released": "2020-12-19",
-  "imageKey": "BeatsSoloPro1,1-verdy"
- },
- {
   "name": "Beats Solo Pro",
   "identifier": [
    "BeatsSoloPro1,1",
@@ -16201,225 +16638,23 @@
     "hex": "F25141",
     "released": "2019-10-15",
     "key": "Red"
+   },
+   {
+    "name": "Black - Wasted Youth Edition",
+    "hex": "111112",
+    "key": "Black - Wasted Youth Edition"
+   },
+   {
+    "name": "Royal Blue and Gold - Eastside Golf Edition",
+    "hex": [
+     "04189A",
+     "B08C45"
+    ],
+    "key": "Royal Blue and Gold - Eastside Golf Edition"
    }
   ],
   "key": "BeatsSoloPro1,1",
   "imageKey": "BeatsSoloPro1,1"
- },
- {
-  "name": "Beats Studio³ Wireless ACW* Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-acw",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2021-10-18",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-acw"
- },
- {
-  "name": "Beats Studio³ Wireless Connor McGregor Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-connor",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "board": [],
-  "imageKey": "BeatsStudio3,2-connor"
- },
- {
-  "name": "Beats Studio³ Wireless Cosmophone",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-cosmophone",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2022-04-01",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-cosmophone"
- },
- {
-  "name": "Beats Studio³ Wireless DJ Khaled Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-djkhaled",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2018-11-16",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-djkhaled"
- },
- {
-  "name": "Beats Studio³ Wireless FaZe Clan Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-faze",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2020-11-30",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-faze"
- },
- {
-  "name": "Beats Studio³ Wireless Ghetto Gastro Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-ghetto",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2021-08-27",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-ghetto"
- },
- {
-  "name": "Beats Studio³ Wireless Highground Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-highground",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2021-10-01",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-highground"
- },
- {
-  "name": "Beats Studio³ Wireless Madhappy Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-madhappy",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2021-12-09",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-madhappy"
- },
- {
-  "name": "Beats Studio³ Wireless NBA Collection",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-nba",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2019-02-14",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-nba"
- },
- {
-  "name": "Beats Studio³ Wireless Neymar Jr. Custom Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-neymar",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2019-02-06",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-neymar"
- },
- {
-  "name": "Beats Studio³ Wireless Psychworld Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-psychworld",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2021-04-22",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-psychworld"
- },
- {
-  "name": "Beats Studio³ Wireless Violet Grey Edition",
-  "identifier": [
-   "BeatsStudio3,2",
-   "BeatsStudio3,1",
-   "Device1,8201",
-   "Device1,8199"
-  ],
-  "key": "BeatsStudio3,2-violet",
-  "soc": "W1",
-  "type": "Beats Headphones",
-  "model": [
-   "A1914"
-  ],
-  "released": "2018-07-12",
-  "board": [],
-  "imageKey": "BeatsStudio3,2-violet"
  },
  {
   "name": "Beats Studio³ Wireless",
@@ -16434,214 +16669,239 @@
   "model": [
    "A1914"
   ],
-  "released": "2017-09-04",
+  "released": [
+   "2017-09-04",
+   "2018",
+   "2018-10",
+   "2019",
+   "2019-02-14",
+   "2019-10",
+   "2021",
+   "2021-04",
+   "2021-10",
+   "2021-12",
+   "2022-04-01"
+  ],
+  "colors": [
+   {
+    "name": "Cosmophones - Kerwin Frost Edition",
+    "hex": "445366",
+    "released": "2022-04-01",
+    "key": "Cosmophones - Kerwin Frost Edition"
+   },
+   {
+    "name": "Heat - Madhappy Edition",
+    "hex": "FA6A00",
+    "released": "2021-12",
+    "key": "Heat - Madhappy Edition"
+   },
+   {
+    "name": "Ice - Madhappy Edition",
+    "hex": "C4D4E4",
+    "released": "2021-12",
+    "key": "Ice - Madhappy Edition"
+   },
+   {
+    "name": "Cement - A-COLD-WALL* Edition",
+    "hex": "48494B",
+    "released": "2021-10",
+    "key": "Cement - A-COLD-WALL* Edition"
+   },
+   {
+    "name": "Neon Green Digi-Camo - Psychworld Edition",
+    "hex": [
+     "56A035",
+     "212123"
+    ],
+    "released": "2021-04",
+    "key": "Neon Green Digi-Camo - Psychworld Edition"
+   },
+   {
+    "name": "Ghetto Gastro Edition",
+    "hex": "3D3D3D",
+    "released": "2021",
+    "key": "Ghetto Gastro Edition"
+   },
+   {
+    "name": "Forest Green",
+    "hex": [
+     "3C3818",
+     "5A553F"
+    ],
+    "released": "2019-10",
+    "key": "Forest Green"
+   },
+   {
+    "name": "Sand Dune",
+    "hex": [
+     "E9DCCB",
+     "F1E3CF"
+    ],
+    "released": "2019-10",
+    "key": "Sand Dune"
+   },
+   {
+    "name": "76ers Blue - NBA Collection",
+    "hex": "2251A8",
+    "released": "2019-02-14",
+    "key": "76ers Blue - NBA Collection"
+   },
+   {
+    "name": "Celtics Black - NBA Collection",
+    "hex": "2F3133",
+    "released": "2019-02-14",
+    "key": "Celtics Black - NBA Collection"
+   },
+   {
+    "name": "Lakers Purple - NBA Collection",
+    "hex": "5A2F6C",
+    "released": "2019-02-14",
+    "key": "Lakers Purple - NBA Collection"
+   },
+   {
+    "name": "Raptors White - NBA Collection",
+    "hex": "E1E1E1",
+    "released": "2019-02-14",
+    "key": "Raptors White - NBA Collection"
+   },
+   {
+    "name": "Rockets Red - NBA Collection",
+    "hex": "AF2930",
+    "released": "2019-02-14",
+    "key": "Rockets Red - NBA Collection"
+   },
+   {
+    "name": "Warriors Royal Blue - NBA Collection",
+    "hex": "1C4690",
+    "released": "2019-02-14",
+    "key": "Warriors Royal Blue - NBA Collection"
+   },
+   {
+    "name": "Neymar Jr. 10 Custom Edition",
+    "hex": [
+     "FFFFFF",
+     "656465"
+    ],
+    "released": "2019",
+    "key": "Neymar Jr. 10 Custom Edition"
+   },
+   {
+    "name": "Crystal Blue",
+    "hex": [
+     "DEC7AF",
+     "C8DEE8"
+    ],
+    "released": "2018-10",
+    "key": "Crystal Blue"
+   },
+   {
+    "name": "Desert Sand",
+    "hex": [
+     "FFF4E3",
+     "F2DDC9"
+    ],
+    "released": "2018-10",
+    "key": "Desert Sand"
+   },
+   {
+    "name": "Gray",
+    "hex": "58595B",
+    "released": "2018-10",
+    "key": "Gray"
+   },
+   {
+    "name": "Midnight Black",
+    "hex": [
+     "834F1B",
+     "1C1D1E"
+    ],
+    "released": "2018-10",
+    "key": "Midnight Black"
+   },
+   {
+    "name": "DJ Khaled Custom Edition",
+    "hex": "9B000D",
+    "released": "2018",
+    "key": "DJ Khaled Custom Edition"
+   },
+   {
+    "name": "Defiant Black-Red",
+    "hex": [
+     "1C1D1E",
+     "B51426"
+    ],
+    "released": "2018",
+    "key": "Defiant Black-Red"
+   },
+   {
+    "name": "Blue",
+    "hex": "0C6E9E",
+    "released": "2017-09-04",
+    "key": "Blue"
+   },
+   {
+    "name": "Matte Black",
+    "hex": "484B4D",
+    "released": "2017-09-04",
+    "key": "Matte Black"
+   },
+   {
+    "name": "Porcelain Rose",
+    "hex": "F2E2D8",
+    "released": "2017-09-04",
+    "key": "Porcelain Rose"
+   },
+   {
+    "name": "Red",
+    "hex": "FF0000",
+    "released": "2017-09-04",
+    "key": "Red"
+   },
+   {
+    "name": "Shadow Gray",
+    "hex": "808080",
+    "released": "2017-09-04",
+    "key": "Shadow Gray"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "released": "2017-09-04",
+    "key": "White"
+   },
+   {
+    "name": "Conor McGregor Edition",
+    "hex": [
+     "DEDEDF",
+     "6DC295"
+    ],
+    "key": "Conor McGregor Edition"
+   },
+   {
+    "name": "Higround Edition",
+    "hex": [
+     "E5A49E",
+     "362A3A"
+    ],
+    "key": "Higround Edition"
+   },
+   {
+    "name": "Red Tiger Camo - FaZe Clan Edition",
+    "hex": [
+     "CC202C",
+     "0B0102"
+    ],
+    "key": "Red Tiger Camo - FaZe Clan Edition"
+   },
+   {
+    "name": "Violet Grey Edition",
+    "hex": "232227",
+    "key": "Violet Grey Edition"
+   }
+  ],
   "board": [],
   "key": "BeatsStudio3,2",
   "imageKey": "BeatsStudio3,2"
- },
- {
-  "name": "Beats Studio Pro Atlanta United FC Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-atlanta",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-atlanta"
- },
- {
-  "name": "Beats Studio Pro Columbus Crew Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-columbus",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-columbus"
- },
- {
-  "name": "Beats Studio Pro fragment design Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-fragment",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024",
-  "imageKey": "BeatsStudioPro1,1-fragment"
- },
- {
-  "name": "Beats Studio Pro Kim K Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-kim",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-08-15",
-  "imageKey": "BeatsStudioPro1,1-kim"
- },
- {
-  "name": "Beats Studio Pro Los Angeles FC Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-la",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-la"
- },
- {
-  "name": "Beats Studio Pro Inter Miami CF Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-miami",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-miami"
- },
- {
-  "name": "Beats Studio Pro Nashville SC Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-nashville",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-nashville"
- },
- {
-  "name": "Beats Studio Pro New York City FC Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-nyc",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-nyc"
- },
- {
-  "name": "Beats Studio Pro St. Louis City SC Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-stl",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-stl"
- },
- {
-  "name": "Beats Studio Pro Stüssy Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-stussy",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2023-12-15",
-  "imageKey": "BeatsStudioPro1,1-stussy"
- },
- {
-  "name": "Beats Studio Pro Toronto FC Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-toronto",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-02-19",
-  "imageKey": "BeatsStudioPro1,1-toronto"
- },
- {
-  "name": "Beats Studio Pro WINDOWSEN Edition",
-  "identifier": [
-   "BeatsStudioPro1,1",
-   "Device1,8215"
-  ],
-  "key": "BeatsStudioPro1,1-windowsen",
-  "type": "Beats Headphones",
-  "board": [
-   "B453AP"
-  ],
-  "model": [
-   "A2924"
-  ],
-  "released": "2024-03-03",
-  "imageKey": "BeatsStudioPro1,1-windowsen"
  },
  {
   "name": "Beats Studio Pro",
@@ -16658,6 +16918,7 @@
   ],
   "released": [
    "2023-07-20",
+   "2024-08-15",
    "2025-09-12"
   ],
   "colors": [
@@ -16672,6 +16933,24 @@
     "hex": "EBD0D7",
     "released": "2025-09-12",
     "key": "Soft Pink"
+   },
+   {
+    "name": "Dune - Kim Kardashian Edition",
+    "hex": "B37F66",
+    "released": "2024-08-15",
+    "key": "Dune - Kim Kardashian Edition"
+   },
+   {
+    "name": "Earth - Kim Kardashian Edition",
+    "hex": "66423A",
+    "released": "2024-08-15",
+    "key": "Earth - Kim Kardashian Edition"
+   },
+   {
+    "name": "Moon - Kim Kardashian Edition",
+    "hex": "ECD1C4",
+    "released": "2024-08-15",
+    "key": "Moon - Kim Kardashian Edition"
    },
    {
     "name": "Black",
@@ -16698,6 +16977,11 @@
     "key": "Sandstone"
    },
    {
+    "name": "Atlanta United FC Edition",
+    "hex": "822627",
+    "key": "Atlanta United FC Edition"
+   },
+   {
     "name": "Black & Gold",
     "hex": [
      "202020",
@@ -16706,9 +16990,97 @@
     "key": "Black & Gold"
    },
    {
+    "name": "Blue - WINDOWSEN Edition",
+    "hex": "315084",
+    "key": "Blue - WINDOWSEN Edition"
+   },
+   {
+    "name": "Columbus Crew Edition",
+    "hex": "F6C94C",
+    "key": "Columbus Crew Edition"
+   },
+   {
+    "name": "Green - WINDOWSEN Edition",
+    "hex": "5D9043",
+    "key": "Green - WINDOWSEN Edition"
+   },
+   {
+    "name": "Inter Miami CF Edition",
+    "hex": "DCABBE",
+    "key": "Inter Miami CF Edition"
+   },
+   {
+    "name": "Los Angeles FC Edition",
+    "hex": "98865B",
+    "key": "Los Angeles FC Edition"
+   },
+   {
+    "name": "Matte Black - fragment design Edition",
+    "hex": [
+     "161616",
+     "FFFFFF"
+    ],
+    "key": "Matte Black - fragment design Edition"
+   },
+   {
     "name": "Matte White",
     "hex": "EEEEEE",
     "key": "Matte White"
+   },
+   {
+    "name": "Nashville SC Edition",
+    "hex": "E2DB4F",
+    "key": "Nashville SC Edition"
+   },
+   {
+    "name": "New York City FC Edition",
+    "hex": "7A9ECD",
+    "key": "New York City FC Edition"
+   },
+   {
+    "name": "Notre Dame Fighting Irish Edition",
+    "hex": "0C2340",
+    "key": "Notre Dame Fighting Irish Edition"
+   },
+   {
+    "name": "Ohio State Buckeyes Edition",
+    "hex": "BB0000",
+    "key": "Ohio State Buckeyes Edition"
+   },
+   {
+    "name": "Purple - WINDOWSEN Edition",
+    "hex": "673D87",
+    "key": "Purple - WINDOWSEN Edition"
+   },
+   {
+    "name": "Red - WINDOWSEN Edition",
+    "hex": "A01516",
+    "key": "Red - WINDOWSEN Edition"
+   },
+   {
+    "name": "St. Louis City SC Edition",
+    "hex": "B1283C",
+    "key": "St. Louis City SC Edition"
+   },
+   {
+    "name": "Stüssy Edition",
+    "hex": "151515",
+    "key": "Stüssy Edition"
+   },
+   {
+    "name": "Tennessee Volunteers Edition",
+    "hex": "FF8200",
+    "key": "Tennessee Volunteers Edition"
+   },
+   {
+    "name": "Toronto FC Edition",
+    "hex": "ABB0B6",
+    "key": "Toronto FC Edition"
+   },
+   {
+    "name": "Yellow - WINDOWSEN Edition",
+    "hex": "C9A61B",
+    "key": "Yellow - WINDOWSEN Edition"
    }
   ],
   "key": "BeatsStudioPro1,1",
@@ -16718,6 +17090,18 @@
   "name": "Beatbox Portable (1st generation)",
   "type": "Beats Speakers",
   "released": "2012-03-11",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -16727,6 +17111,18 @@
  {
   "name": "Beatbox Portable (2nd generation)",
   "type": "Beats Speakers",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "White",
+    "hex": "FFFFFF",
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -16736,6 +17132,24 @@
  {
   "name": "Beatbox Portable (3rd generation)",
   "type": "Beats Speakers",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": [
+     "0F0F17",
+     "AA0720"
+    ],
+    "key": "Black"
+   },
+   {
+    "name": "White",
+    "hex": [
+     "F6F6F8",
+     "6F1A2D"
+    ],
+    "key": "White"
+   }
+  ],
   "model": [],
   "board": [],
   "identifier": [],
@@ -17127,6 +17541,23 @@
    "B0514"
   ],
   "released": "2013-11-13",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "000000",
+    "key": "Black"
+   },
+   {
+    "name": "Metallic Sky",
+    "hex": "697680",
+    "key": "Metallic Sky"
+   },
+   {
+    "name": "Titanium",
+    "hex": "7A7773",
+    "key": "Titanium"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "Beats Pill XL",
@@ -18476,86 +18907,6 @@
   ],
   "key": "AudioAccessory6,1",
   "imageKey": "AudioAccessory6,1"
- },
- {
-  "name": "Apple HomeView",
-  "identifier": [
-   "HomeAccessory17,1"
-  ],
-  "soc": "A18",
-  "cpid": "0x8140",
-  "arch": "arm64e",
-  "type": "Apple HomeView",
-  "board": [
-   "J490AP"
-  ],
-  "bdid": "0x02",
-  "model": [
-   "A3218"
-  ],
-  "released": "2026-11-13",
-  "colors": [
-   {
-    "name": "Rose Pink",
-    "hex": "E5D4D2",
-    "released": "2026-11-13",
-    "key": "Rose Pink"
-   },
-   {
-    "name": "Silver",
-    "hex": "E3E4E5",
-    "released": "2026-11-13",
-    "key": "Silver"
-   },
-   {
-    "name": "Space Gray",
-    "hex": "B4B4B8",
-    "released": "2026-11-13",
-    "key": "Space Gray"
-   },
-   {
-    "name": "Starlight",
-    "hex": "EBE1D5",
-    "released": "2026-11-13",
-    "key": "Starlight"
-   }
-  ],
-  "key": "HomeAccessory17,1",
-  "imageKey": "HomeAccessory17,1"
- },
- {
-  "name": "Apple HomeView (Wall Mounted)",
-  "identifier": [
-   "HomeAccessory17,2"
-  ],
-  "soc": "A18",
-  "cpid": "0x8140",
-  "arch": "arm64e",
-  "type": "Apple HomeView",
-  "board": [
-   "J491AP"
-  ],
-  "bdid": "0x06",
-  "model": [
-   "A3300"
-  ],
-  "released": "2026-11-13",
-  "colors": [
-   {
-    "name": "Silver",
-    "hex": "E3E4E5",
-    "released": "2026-11-13",
-    "key": "Silver"
-   },
-   {
-    "name": "Space Gray",
-    "hex": "B4B4B8",
-    "released": "2026-11-13",
-    "key": "Space Gray"
-   }
-  ],
-  "key": "HomeAccessory17,2",
-  "imageKey": "HomeAccessory17,2"
  },
  {
   "name": "Apple Adjustable Keyboard",
