@@ -1,39 +1,39 @@
 {
  "table": "device",
- "fingerbank_generated_on": 1796007815,
- "rows": 123339,
+ "fingerbank_generated_on": 1796180995,
+ "rows": 123385,
  "files": [
   {
    "file": "csv/device.csv",
-   "rows": 123339,
-   "bytes": 17270328,
-   "sha256": "a967c3b47844cea85c6f8bad8e564e5aad62f1ad4fa1fea5244d9494e3f4bc85",
+   "rows": 123385,
+   "bytes": 17278086,
+   "sha256": "b81334d519bd5a2f9f5ecd0854cd076e4fc7bb9af881edeaaeb546ed1afd8cee",
    "first_id": 1,
-   "last_id": 167159
+   "last_id": 167205
   },
   {
    "file": "sqlite/device.db",
-   "rows": 123339,
-   "bytes": 18894848,
-   "sha256": "18cbbbc330dcc4aff1879a474fd204cfb027c1331951980995fb3fc4e882b302",
+   "rows": 123385,
+   "bytes": 18903040,
+   "sha256": "2b6e18848921bae7847c24b4d891e3136aef8bd1b4ee3ab0f7da62c60831c90a",
    "first_id": 1,
-   "last_id": 167159
+   "last_id": 167205
   },
   {
    "file": "parquet/device.parquet",
-   "rows": 123339,
-   "bytes": 4881602,
-   "sha256": "2ffa90e0f19e1cfb2b8abcc06f8edd7aee7b73e9d869bf80450ed54664dd52d8",
+   "rows": 123385,
+   "bytes": 4884183,
+   "sha256": "29d4e681a077c53b0abe3c66c63854341b3134ad26ce3f255ae471a2c48dcd28",
    "first_id": 1,
-   "last_id": 167159
+   "last_id": 167205
   },
   {
    "file": "json/device.json",
-   "rows": 123339,
-   "bytes": 46786838,
-   "sha256": "6ca2a51f3a8257f65a65962822f5b621e167cf016fcf091781e16a3dbe150200",
+   "rows": 123385,
+   "bytes": 46805452,
+   "sha256": "dc816adf5208917213c8e14c8e13eb031fe2ad65722a94d268c40e3556ba26d8",
    "first_id": 1,
-   "last_id": 167159,
+   "last_id": 167205,
    "note": "feed: id,name,mobile,tablet,created_at,updated_at,parent_id,inherit,submitter_id,approved,devices_count,details,updated_by_id,virtual_parent_id,virtual_devices_count,simplified_name"
   }
  ]

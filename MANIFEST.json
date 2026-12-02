@@ -1,10 +1,10 @@
 {
- "fingerbank_generated_on": 1796007815,
+ "fingerbank_generated_on": 1796180995,
  "tables": {
   "dhcp_fingerprint": {
    "table": "dhcp_fingerprint",
-   "fingerbank_generated_on": 1796007815,
-   "rows": 543449,
+   "fingerbank_generated_on": 1796180995,
+   "rows": 544706,
    "files": [
     {
      "file": "json/dhcp_signature.part-00000000-00249999.json",
@@ -72,60 +72,60 @@
     },
     {
      "file": "json/dhcp_signature.part-00500000-00749999.json",
-     "rows": 81382,
-     "bytes": 16636903,
-     "sha256": "5835acd2a392f3d6e0503c6e5b9deaa817c9995b9f29fe5218621c32b7d4f73d",
+     "rows": 82639,
+     "bytes": 16892183,
+     "sha256": "4261c37932c59ba490da6b8c64b34ec72e1eab457b06acfe5e5f96fd5fab899e",
      "first_id": 500000,
-     "last_id": 581381
+     "last_id": 582638
     },
     {
      "file": "csv/dhcp_signature.part-00500000-00749999.csv",
-     "rows": 81382,
-     "bytes": 12079539,
-     "sha256": "db84f57e245134c71f1f173098c9f213bbd40912cdfd21732ed48cbc7624ff58",
+     "rows": 82639,
+     "bytes": 12264427,
+     "sha256": "ffcc2b4871f0763d9abec8589284ea4f0c8f9d37812a40f624c0820ce6e23b50",
      "first_id": 500000,
-     "last_id": 581381
+     "last_id": 582638
     },
     {
      "file": "sqlite/dhcp_signature.part-00500000-00749999.db",
-     "rows": 81382,
-     "bytes": 13524992,
-     "sha256": "e1f8d3e5bea2d88929161ed044fab7986a395a493200a164a096b6e8d9b7fb2f",
+     "rows": 82639,
+     "bytes": 13733888,
+     "sha256": "e6657599ef467494e66310130d37dde328c113ee09793c8699ad8976956924d1",
      "first_id": 500000,
-     "last_id": 581381
+     "last_id": 582638
     },
     {
      "file": "parquet/dhcp_signature.part-00500000-00749999.parquet",
-     "rows": 81382,
-     "bytes": 4543191,
-     "sha256": "b5f9536dcc4bffca0c3c3cfb98a892eecf38db71be22eff37ae862ab5e335df9",
+     "rows": 82639,
+     "bytes": 4608495,
+     "sha256": "03eccc33664cc0d00a2ed438d28eba326c859ec699324330a9f4735bb7faf5a9",
      "first_id": 500000,
-     "last_id": 581381
+     "last_id": 582638
     },
     {
      "file": "json/dhcp_signature.json",
-     "rows": 543449,
-     "bytes": 75520255,
-     "sha256": "0f527d10a8387cc307d4530e4cfb38b9aab8d3ea506e9865e596e5423a883f9d",
+     "rows": 544706,
+     "bytes": 75687545,
+     "sha256": "4290bcb53590ae7a627b8eaba5873327de387a4e428269fec1b8254448caef45",
      "first_id": 0,
-     "last_id": 581381,
+     "last_id": 582638,
      "note": "feed: id,value,ignored"
     },
     {
      "file": "json/dhcp_signature_timestamps.json",
-     "rows": 543449,
-     "bytes": 46129741,
-     "sha256": "85a709b12f77a49d43e221729fdd5db8860a437a6cde26b480e08bc4840544ca",
+     "rows": 544706,
+     "bytes": 46236586,
+     "sha256": "42d9f60d1b09855f37af3d33ce4b7f41c977d4ab4e3437ecdcf364b8c28168c8",
      "first_id": 0,
-     "last_id": 581381,
+     "last_id": 582638,
      "note": "companion: id,created_at,updated_at"
     }
    ]
   },
   "dhcp_vendor": {
    "table": "dhcp_vendor",
-   "fingerbank_generated_on": 1796007815,
-   "rows": 467023,
+   "fingerbank_generated_on": 1796180995,
+   "rows": 467338,
    "files": [
     {
      "file": "json/dhcp_vendor.part-00000000-00249999.json",
@@ -161,59 +161,59 @@
     },
     {
      "file": "json/dhcp_vendor.part-00250000-00499999.json",
-     "rows": 226982,
-     "bytes": 26682429,
-     "sha256": "af57d79b2f7e22f84d3139aba520af09c8233e5fec69654cc0fbd1e9e1529a2a",
+     "rows": 227297,
+     "bytes": 26721016,
+     "sha256": "28c2fe227b633e26e18f7a8d093ad1891b206aee15d5e967068890e24cde149f",
      "first_id": 250000,
-     "last_id": 476987
+     "last_id": 477302
     },
     {
      "file": "csv/dhcp_vendor.part-00250000-00499999.csv",
-     "rows": 226982,
-     "bytes": 15875357,
-     "sha256": "afc9318ac2ef8957379de634b25040743083c984d98c616231ef2b28fb4be3bd",
+     "rows": 227297,
+     "bytes": 15898944,
+     "sha256": "84eb6f195fa61e0fae419c9b5919df3f5f5bec243c84ba859a02324f1e4db1ef",
      "first_id": 250000,
-     "last_id": 476987
+     "last_id": 477302
     },
     {
      "file": "sqlite/dhcp_vendor.part-00250000-00499999.db",
-     "rows": 226982,
-     "bytes": 19570688,
-     "sha256": "40eef2594e44992d42729b7a1c9d0e51ae6ccc95b6b285970162d33d77b1b69c",
+     "rows": 227297,
+     "bytes": 19599360,
+     "sha256": "4219520aa43723d6fa624aa65964cb91dcf92a811fb7c58e930f10eef4edc829",
      "first_id": 250000,
-     "last_id": 476987
+     "last_id": 477302
     },
     {
      "file": "parquet/dhcp_vendor.part-00250000-00499999.parquet",
-     "rows": 226982,
-     "bytes": 9168289,
-     "sha256": "1b4de18fbacb687bc71ce0ef7cbfeb90718273433d6c06dde4a1083e428c4de2",
+     "rows": 227297,
+     "bytes": 9181779,
+     "sha256": "5f68a45403d34dddad076d6f137c17cd07ab0222f45d9c17676253d9a81a4dde",
      "first_id": 250000,
-     "last_id": 476987
+     "last_id": 477302
     },
     {
      "file": "json/dhcp_vendor.json",
-     "rows": 467023,
-     "bytes": 22553028,
-     "sha256": "40b47dda8ca021307cddef05e8fa39a8e1c75792931d0cf659da0e67a759a3a0",
+     "rows": 467338,
+     "bytes": 22569565,
+     "sha256": "5936a155bb66e8608b0f80d571b3810021d2513f889bc6ad6afa5cdfa21a5bf7",
      "first_id": 0,
-     "last_id": 476987,
+     "last_id": 477302,
      "note": "feed: id,value"
     },
     {
      "file": "json/dhcp_vendor_timestamps.json",
-     "rows": 467023,
-     "bytes": 39604373,
-     "sha256": "ad555944b1728530a215678ee368e9f8c2bf8d13816211ff390cee1a50c660f2",
+     "rows": 467338,
+     "bytes": 39631148,
+     "sha256": "d11e2c5876eb0b4eec8eb5c09fe671c9f3f6660e91769966caa61e4031febc0c",
      "first_id": 0,
-     "last_id": 476987,
+     "last_id": 477302,
      "note": "companion: id,created_at,updated_at"
     }
    ]
   },
   "dhcp6_fingerprint": {
    "table": "dhcp6_fingerprint",
-   "fingerbank_generated_on": 1796007815,
+   "fingerbank_generated_on": 1796180995,
    "rows": 1666,
    "files": [
     {
@@ -253,7 +253,7 @@
   },
   "dhcp6_enterprise": {
    "table": "dhcp6_enterprise",
-   "fingerbank_generated_on": 1796007815,
+   "fingerbank_generated_on": 1796180995,
    "rows": 58405,
    "files": [
     {
@@ -293,8 +293,8 @@
   },
   "mac_vendor": {
    "table": "mac_vendor",
-   "fingerbank_generated_on": 1796007815,
-   "rows": 10463935,
+   "fingerbank_generated_on": 1796180995,
+   "rows": 10464222,
    "files": [
     {
      "file": "json/mac_vendor.part-00000000-00399999.json",
@@ -1130,74 +1130,74 @@
     },
     {
      "file": "json/mac_vendor.part-10400000-10799999.json",
-     "rows": 181589,
-     "bytes": 25240874,
-     "sha256": "d88dea4464c3d2866113e54de803d30338f3955e0794b3edbbc5287554c3cc1c",
+     "rows": 181876,
+     "bytes": 25280767,
+     "sha256": "1d96e6e20bd0aedee9865ca4e03afc22fb059a24f1c7591beca5ae8795a2f130",
      "first_id": 10400000,
-     "last_id": 10581588
+     "last_id": 10581875
     },
     {
      "file": "csv/mac_vendor.part-10400000-10799999.csv",
-     "rows": 181589,
-     "bytes": 15253510,
-     "sha256": "a8cd1a14e2c7573794d566c6247b8aa6213cc9210c515854f391c26ac652cc29",
+     "rows": 181876,
+     "bytes": 15277618,
+     "sha256": "9f193a4f8a98a88eb147452d7214d28d0ac2f9cb44dc2cdc65db6f690cf330e1",
      "first_id": 10400000,
-     "last_id": 10581588
+     "last_id": 10581875
     },
     {
      "file": "sqlite/mac_vendor.part-10400000-10799999.db",
-     "rows": 181589,
-     "bytes": 18534400,
-     "sha256": "259a29698ba27a057a4b8cca4c67fd9fdaf622f2fad9359178b7763f7e3d52a8",
+     "rows": 181876,
+     "bytes": 18567168,
+     "sha256": "33e3777c0e815befd6cc1b103c0f7e5b99e26bd7fda7a7e220dd9697ce527237",
      "first_id": 10400000,
-     "last_id": 10581588
+     "last_id": 10581875
     },
     {
      "file": "parquet/mac_vendor.part-10400000-10799999.parquet",
-     "rows": 181589,
-     "bytes": 5851733,
-     "sha256": "971fcfc48eaebb70133cdacedca31cb1af60bcd15087610352b3354db4bb8173",
+     "rows": 181876,
+     "bytes": 5860186,
+     "sha256": "c3e4e0a7f64c1b53f4637d9785493dfc059695fad1b988ddbcbd6df7d352b6fa",
      "first_id": 10400000,
-     "last_id": 10581588
+     "last_id": 10581875
     }
    ]
   },
   "device": {
    "table": "device",
-   "fingerbank_generated_on": 1796007815,
-   "rows": 123339,
+   "fingerbank_generated_on": 1796180995,
+   "rows": 123385,
    "files": [
     {
      "file": "csv/device.csv",
-     "rows": 123339,
-     "bytes": 17270328,
-     "sha256": "a967c3b47844cea85c6f8bad8e564e5aad62f1ad4fa1fea5244d9494e3f4bc85",
+     "rows": 123385,
+     "bytes": 17278086,
+     "sha256": "b81334d519bd5a2f9f5ecd0854cd076e4fc7bb9af881edeaaeb546ed1afd8cee",
      "first_id": 1,
-     "last_id": 167159
+     "last_id": 167205
     },
     {
      "file": "sqlite/device.db",
-     "rows": 123339,
-     "bytes": 18894848,
-     "sha256": "18cbbbc330dcc4aff1879a474fd204cfb027c1331951980995fb3fc4e882b302",
+     "rows": 123385,
+     "bytes": 18903040,
+     "sha256": "2b6e18848921bae7847c24b4d891e3136aef8bd1b4ee3ab0f7da62c60831c90a",
      "first_id": 1,
-     "last_id": 167159
+     "last_id": 167205
     },
     {
      "file": "parquet/device.parquet",
-     "rows": 123339,
-     "bytes": 4881602,
-     "sha256": "2ffa90e0f19e1cfb2b8abcc06f8edd7aee7b73e9d869bf80450ed54664dd52d8",
+     "rows": 123385,
+     "bytes": 4884183,
+     "sha256": "29d4e681a077c53b0abe3c66c63854341b3134ad26ce3f255ae471a2c48dcd28",
      "first_id": 1,
-     "last_id": 167159
+     "last_id": 167205
     },
     {
      "file": "json/device.json",
-     "rows": 123339,
-     "bytes": 46786838,
-     "sha256": "6ca2a51f3a8257f65a65962822f5b621e167cf016fcf091781e16a3dbe150200",
+     "rows": 123385,
+     "bytes": 46805452,
+     "sha256": "dc816adf5208917213c8e14c8e13eb031fe2ad65722a94d268c40e3556ba26d8",
      "first_id": 1,
-     "last_id": 167159,
+     "last_id": 167205,
      "note": "feed: id,name,mobile,tablet,created_at,updated_at,parent_id,inherit,submitter_id,approved,devices_count,details,updated_by_id,virtual_parent_id,virtual_devices_count,simplified_name"
     }
    ]
