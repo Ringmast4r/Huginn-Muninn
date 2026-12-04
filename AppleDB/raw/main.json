@@ -32277,6 +32277,19 @@
   "imageKey": "AC Wellness"
  },
  {
+  "name": "AK Notepad (Android)",
+  "type": "Software",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.akproduction.notepad",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "AK Notepad (Android)",
+  "imageKey": "AK Notepad (Android)"
+ },
+ {
   "name": "Accessory Developer Assistant",
   "type": "Software",
   "released": "2023-03-17",
@@ -33223,6 +33236,19 @@
   "imageKey": "Cards"
  },
  {
+  "name": "Catch Notes (Android)",
+  "type": "Software",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.threebanana.notes",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Catch Notes (Android)",
+  "imageKey": "Catch Notes (Android)"
+ },
+ {
   "name": "Catch Notes (iOS)",
   "type": "Software",
   "released": "2010-02-12",
@@ -33235,6 +33261,20 @@
   "identifier": [],
   "key": "Catch Notes (iOS)",
   "imageKey": "Catch Notes (iOS)"
+ },
+ {
+  "name": "Chomp (Android)",
+  "type": "Software",
+  "released": "2011-02-28",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.chomp.android",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Chomp (Android)",
+  "imageKey": "Chomp (Android)"
  },
  {
   "name": "Chomp",
@@ -33307,6 +33347,16 @@
   "identifier": [],
   "key": "Claris FileMaker Go 2026",
   "imageKey": "Claris FileMaker Go 2026"
+ },
+ {
+  "name": "Claris FileMaker Pro (Windows)",
+  "type": "Software",
+  "appLink": "https://www.claris.com/resources/downloads/#win",
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Claris FileMaker Pro (Windows)",
+  "imageKey": "Claris FileMaker Pro (Windows)"
  },
  {
   "name": "Claris Go",
@@ -33394,6 +33444,19 @@
   "imageKey": "Command Line Tools for Xcode"
  },
  {
+  "name": "Compass (Android)",
+  "type": "Software",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.apksoftware.compass",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Compass (Android)",
+  "imageKey": "Compass (Android)"
+ },
+ {
   "name": "Compressor (Creator Studio)",
   "type": "Software",
   "released": "2026-01-28",
@@ -33450,6 +33513,20 @@
   "identifier": [],
   "key": "Cue",
   "imageKey": "Cue"
+ },
+ {
+  "name": "Dark Echo (Android)",
+  "type": "Software",
+  "released": "2015-02",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.rac7.DarkEcho",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Dark Echo (Android)",
+  "imageKey": "Dark Echo (Android)"
  },
  {
   "name": "Dark Echo (iOS)",
@@ -34167,6 +34244,20 @@
   "imageKey": "HomeKit Companion"
  },
  {
+  "name": "HopStop (Android)",
+  "type": "Software",
+  "released": "2010-12",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.hopstop",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "HopStop (Android)",
+  "imageKey": "HopStop (Android)"
+ },
+ {
   "name": "HopStop for iPad",
   "type": "Software",
   "released": "2012-01-20",
@@ -34680,6 +34771,20 @@
   "imageKey": "News Previewer"
  },
  {
+  "name": "NextVR (Google Daydream)",
+  "type": "Software",
+  "released": "2016-12",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.nextvr.lunar.gp.daydream",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "NextVR (Google Daydream)",
+  "imageKey": "NextVR (Google Daydream)"
+ },
+ {
   "name": "NextVR Now (Android)",
   "type": "Software",
   "released": "2017-10-17",
@@ -35133,6 +35238,20 @@
   "imageKey": "Schoolwork"
  },
  {
+  "name": "Scout FM (Android)",
+  "type": "Software",
+  "released": "2017-12",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.subcast.radio.android.prod",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Scout FM (Android)",
+  "imageKey": "Scout FM (Android)"
+ },
+ {
   "name": "Scout FM (iOS)",
   "type": "Software",
   "released": "2017-12-11",
@@ -35199,6 +35318,20 @@
   "imageKey": "Shazam (Android)"
  },
  {
+  "name": "Shazam (BlackBerry OS)",
+  "type": "Software",
+  "released": "2009-04-01",
+  "appLink": {
+   "url": "http://appworld.blackberry.com/webstore/content/933",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Shazam (BlackBerry OS)",
+  "imageKey": "Shazam (BlackBerry OS)"
+ },
+ {
   "name": "Shazam (Chrome)",
   "type": "Software",
   "released": "2021-12-13",
@@ -35219,6 +35352,19 @@
   "identifier": [],
   "key": "Shazam (Wear OS)",
   "imageKey": "Shazam (Wear OS)"
+ },
+ {
+  "name": "Shazam (Windows)",
+  "type": "Software",
+  "appLink": {
+   "url": "https://apps.microsoft.com/detail/9WZDNCRFJ0QQ",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Shazam (Windows)",
+  "imageKey": "Shazam (Windows)"
  },
  {
   "name": "Shazam (iOS)",
@@ -35271,6 +35417,20 @@
   "imageKey": "Shazam for iPad"
  },
  {
+  "name": "Shazam Encore (Android)",
+  "type": "Software",
+  "released": "2010-07",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.shazam.encore.android",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Shazam Encore (Android)",
+  "imageKey": "Shazam Encore (Android)"
+ },
+ {
   "name": "Shazam Encore (iOS)",
   "type": "Software",
   "released": "2009-11-09",
@@ -35283,6 +35443,20 @@
   "identifier": [],
   "key": "Shazam Encore (iOS)",
   "imageKey": "Shazam Encore (iOS)"
+ },
+ {
+  "name": "Shazam Player (iOS)",
+  "type": "Software",
+  "released": "2012-01-07",
+  "appLink": {
+   "url": "https://itunes.apple.com/us/app/shazam-player/id485316980",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Shazam Player (iOS)",
+  "imageKey": "Shazam Player (iOS)"
  },
  {
   "name": "Shazam(RED) (iOS)",
@@ -35489,6 +35663,20 @@
   "identifier": [],
   "key": "Spek",
   "imageKey": "Spek"
+ },
+ {
+  "name": "Splitter Critters (Android)",
+  "type": "Software",
+  "released": "2017-02",
+  "appLink": {
+   "url": "https://play.google.com/store/apps/details?id=com.rac7.SplitterCritters",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Splitter Critters (Android)",
+  "imageKey": "Splitter Critters (Android)"
  },
  {
   "name": "Splitter Critters (iOS)",
