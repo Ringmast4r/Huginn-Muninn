@@ -32342,7 +32342,7 @@
  {
   "name": "App Store Connect",
   "type": "Software",
-  "released": "2018-06-13",
+  "released": "2018-06-05",
   "appLink": "https://apps.apple.com/us/app/app-store-connect/id1234793120",
   "model": [],
   "board": [],
@@ -33586,7 +33586,7 @@
  {
   "name": "DeskConnect (macOS)",
   "type": "Software",
-  "released": "2013-08-29",
+  "released": "2013-08-28",
   "appLink": {
    "url": "https://itunes.apple.com/us/app/deskconnect/id642220194?mt=12",
    "active": false
@@ -33772,6 +33772,20 @@
   "identifier": [],
   "key": "Embark Philadelphia",
   "imageKey": "Embark Philadelphia"
+ },
+ {
+  "name": "Embark SF",
+  "type": "Software",
+  "released": "2013-05-15",
+  "appLink": {
+   "url": "https://itunes.apple.com/us/app/embark-sf-bay-area-transit/id636196478",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Embark SF",
+  "imageKey": "Embark SF"
  },
  {
   "name": "Embark iBart",
@@ -34007,7 +34021,7 @@
  {
   "name": "Find My Friends",
   "type": "Software",
-  "released": "2011-10-13",
+  "released": "2011-10-12",
   "appLink": "https://apps.apple.com/us/app/find-my-friends/id466122094",
   "model": [],
   "board": [],
@@ -34043,7 +34057,7 @@
  {
   "name": "Flyby Messenger",
   "type": "Software",
-  "released": "2014-02-26",
+  "released": "2014-01-15",
   "appLink": {
    "url": "https://itunes.apple.com/us/app/flyby-messenger/id791392575",
    "active": false
@@ -34644,6 +34658,20 @@
   "imageKey": "Media Feed Validator"
  },
  {
+  "name": "Metaio Toolbox",
+  "type": "Software",
+  "released": "2012-10-04",
+  "appLink": {
+   "url": "https://apps.apple.com/us/app/id564786378",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "Metaio Toolbox",
+  "imageKey": "Metaio Toolbox"
+ },
+ {
   "name": "MobileMe Gallery",
   "type": "Software",
   "released": "2010-01-14",
@@ -34927,7 +34955,7 @@
  {
   "name": "Pixelmator (iOS)",
   "type": "Software",
-  "released": "2014-10-24",
+  "released": "2014-10-23",
   "appLink": "https://apps.apple.com/us/app/pixelmator/id924695435",
   "model": [],
   "board": [],
@@ -35681,7 +35709,7 @@
  {
   "name": "Splitter Critters (iOS)",
   "type": "Software",
-  "released": "2017-01-26",
+  "released": "2017-01-25",
   "appLink": {
    "url": "https://apps.apple.com/us/app/splitter-critters/id1107320261",
    "active": false
@@ -35976,7 +36004,7 @@
  {
   "name": "Vilynx",
   "type": "Software",
-  "released": "2013-09-30",
+  "released": "2012-09-21",
   "appLink": {
    "url": "https://itunes.apple.com/us/app/vilynx-protect-upload-manage/id529967063",
    "active": false
@@ -36081,6 +36109,20 @@
   "identifier": [],
   "key": "iAd Tester",
   "imageKey": "iAd Tester"
+ },
+ {
+  "name": "iBART Live",
+  "type": "Software",
+  "released": "2009-05-28",
+  "appLink": {
+   "url": "https://itunes.apple.com/us/app/id313651922/",
+   "active": false
+  },
+  "model": [],
+  "board": [],
+  "identifier": [],
+  "key": "iBART Live",
+  "imageKey": "iBART Live"
  },
  {
   "name": "iBooks Author",
@@ -36399,7 +36441,7 @@
  {
   "name": "metaio Creator Mobile",
   "type": "Software",
-  "released": "2012-03-02",
+  "released": "2012-02-26",
   "appLink": {
    "url": "https://itunes.apple.com/us/app/metaio-creator-mobile/id503881220",
    "active": false
@@ -38266,7 +38308,7 @@
   "model": [
    "A1065"
   ],
-  "released": "2003-11-01",
+  "released": "2003-11-18",
   "board": [],
   "imageKey": "PowerMac6,3-20-inch"
  },
@@ -38604,13 +38646,13 @@
   "model": [
    "A1418"
   ],
-  "released": "2012-10-23",
+  "released": "2012-11-30",
   "discontinued": "2013-09-24",
   "colors": [
    {
     "name": "Silver",
     "hex": "E9E9EB",
-    "released": "2012-10-23",
+    "released": "2012-11-30",
     "discontinued": "2013-09-24",
     "key": "Silver"
    }
@@ -38631,13 +38673,13 @@
   "model": [
    "A1419"
   ],
-  "released": "2012-10-23",
+  "released": "2012-12-13",
   "discontinued": "2013-09-24",
   "colors": [
    {
     "name": "Silver",
     "hex": "E9E9EB",
-    "released": "2012-10-23",
+    "released": "2012-12-13",
     "discontinued": "2013-09-24",
     "key": "Silver"
    }
