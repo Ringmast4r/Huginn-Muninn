@@ -1,7 +1,7 @@
 {
  "table": "dhcp_vendor",
- "fingerbank_generated_on": 1796699075,
- "rows": 467992,
+ "fingerbank_generated_on": 1796785440,
+ "rows": 468088,
  "files": [
   {
    "file": "json/dhcp_vendor.part-00000000-00249999.json",
@@ -37,52 +37,52 @@
   },
   {
    "file": "json/dhcp_vendor.part-00250000-00499999.json",
-   "rows": 227951,
-   "bytes": 26800135,
-   "sha256": "94d154d1b75b53b23cab8179b1e9858b1909148b04d4d39756a4f1b2eb3e6721",
+   "rows": 228047,
+   "bytes": 26811454,
+   "sha256": "0a6c443ae9ec7164fd008c70486367e79ea393cbaa66abdb1fa6af42cbf15144",
    "first_id": 250000,
-   "last_id": 477956
+   "last_id": 478052
   },
   {
    "file": "csv/dhcp_vendor.part-00250000-00499999.csv",
-   "rows": 227951,
-   "bytes": 15946912,
-   "sha256": "201399df93280a80d8df427a348e612eb87799b5bc9366f18b8a16a180da358d",
+   "rows": 228047,
+   "bytes": 15953670,
+   "sha256": "166c3fafa1c869665e9c71ef186bdca8d2711e655390c6aa995b6dd4c9c751d4",
    "first_id": 250000,
-   "last_id": 477956
+   "last_id": 478052
   },
   {
    "file": "sqlite/dhcp_vendor.part-00250000-00499999.db",
-   "rows": 227951,
-   "bytes": 19656704,
-   "sha256": "d268ddbd33bcdb3814877829c24b1c65f56a97d0d5f013a6fc210d7611d3a136",
+   "rows": 228047,
+   "bytes": 19664896,
+   "sha256": "df9bb25d905bcd1a1d9fd2247615d7fd92c46574198a258c115b9510e8d9a31c",
    "first_id": 250000,
-   "last_id": 477956
+   "last_id": 478052
   },
   {
    "file": "parquet/dhcp_vendor.part-00250000-00499999.parquet",
-   "rows": 227951,
-   "bytes": 9208605,
-   "sha256": "ed2bcf2eb13c5856a26c5bc59433a5f1f5462b743ddcaecdd695b1bcd7047966",
+   "rows": 228047,
+   "bytes": 9212381,
+   "sha256": "73c28d3a70ad3d76cd7740690db1ab1acc535afce6dedaba4b260006d6d5ab96",
    "first_id": 250000,
-   "last_id": 477956
+   "last_id": 478052
   },
   {
    "file": "json/dhcp_vendor.json",
-   "rows": 467992,
-   "bytes": 22602904,
-   "sha256": "919a884b694b681288322cfc206cc8c5fed02d824209f8fa572e38796640da88",
+   "rows": 468088,
+   "bytes": 22607503,
+   "sha256": "66db7ecbc61a87c7b16ea9d61eca3a152f15b2f5bad7cfe9bb56f2013ce19a98",
    "first_id": 0,
-   "last_id": 477956,
+   "last_id": 478052,
    "note": "feed: id,value"
   },
   {
    "file": "json/dhcp_vendor_timestamps.json",
-   "rows": 467992,
-   "bytes": 39686738,
-   "sha256": "9bad3546d74a038d6bd2dbaf2ec33fb0c33fd9da28b023c9bcc3d40609ba485e",
+   "rows": 468088,
+   "bytes": 39694898,
+   "sha256": "b435059f4dd214237d3b3e1a277ebeedcab39a2ff5c09caf45c673b42f695be7",
    "first_id": 0,
-   "last_id": 477956,
+   "last_id": 478052,
    "note": "companion: id,created_at,updated_at"
   }
  ]
