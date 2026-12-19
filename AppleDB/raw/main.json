@@ -634,6 +634,38 @@
    "A3132"
   ],
   "released": "2023-09-14",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "4F4F53",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Evergreen",
+    "hex": "4B574F",
+    "released": "2023-09-14",
+    "key": "Evergreen"
+   },
+   {
+    "name": "Mulberry",
+    "hex": "734856",
+    "released": "2023-09-14",
+    "key": "Mulberry"
+   },
+   {
+    "name": "Pacific Blue",
+    "hex": "365264",
+    "released": "2023-09-14",
+    "key": "Pacific Blue"
+   },
+   {
+    "name": "Taupe",
+    "hex": "957963",
+    "released": "2023-09-14",
+    "key": "Taupe"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "iPhone 15 FineWoven Case with MagSafe",
@@ -658,6 +690,38 @@
    "A3133"
   ],
   "released": "2023-09-14",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "4F4F53",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Evergreen",
+    "hex": "4B574F",
+    "released": "2023-09-14",
+    "key": "Evergreen"
+   },
+   {
+    "name": "Mulberry",
+    "hex": "734856",
+    "released": "2023-09-14",
+    "key": "Mulberry"
+   },
+   {
+    "name": "Pacific Blue",
+    "hex": "365264",
+    "released": "2023-09-14",
+    "key": "Pacific Blue"
+   },
+   {
+    "name": "Taupe",
+    "hex": "957963",
+    "released": "2023-09-14",
+    "key": "Taupe"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "iPhone 15 Plus FineWoven Case with MagSafe",
@@ -672,6 +736,80 @@
   "released": [
    "2023-09-14",
    "2024-03-06"
+  ],
+  "colors": [
+   {
+    "name": "Light Blue",
+    "hex": "ADC5D2",
+    "released": "2024-03-06",
+    "key": "Light Blue"
+   },
+   {
+    "name": "Pink",
+    "hex": "FF8090",
+    "released": "2024-03-06",
+    "key": "Pink"
+   },
+   {
+    "name": "Soft Mint",
+    "hex": "E1ECDD",
+    "released": "2024-03-06",
+    "key": "Soft Mint"
+   },
+   {
+    "name": "Sunshine",
+    "hex": "FFC45B",
+    "released": "2024-03-06",
+    "key": "Sunshine"
+   },
+   {
+    "name": "Black",
+    "hex": "323434",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Clay",
+    "hex": "8C8378",
+    "released": "2023-09-14",
+    "key": "Clay"
+   },
+   {
+    "name": "Cypress",
+    "hex": "616F60",
+    "released": "2023-09-14",
+    "key": "Cypress"
+   },
+   {
+    "name": "Guava",
+    "hex": "FF6F6D",
+    "released": "2023-09-14",
+    "key": "Guava"
+   },
+   {
+    "name": "Light Pink",
+    "hex": "FCE8E4",
+    "released": "2023-09-14",
+    "key": "Light Pink"
+   },
+   {
+    "name": "Orange Sorbet",
+    "hex": "FFA97B",
+    "released": "2023-09-14",
+    "key": "Orange Sorbet"
+   },
+   {
+    "name": "Storm Blue",
+    "hex": "414C58",
+    "released": "2023-09-14",
+    "key": "Storm Blue"
+   },
+   {
+    "name": "Winter Blue",
+    "hex": "728FAF",
+    "released": "2023-09-14",
+    "key": "Winter Blue"
+   }
   ],
   "board": [],
   "identifier": [],
@@ -697,6 +835,38 @@
    "A3134"
   ],
   "released": "2023-09-14",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "4F4F53",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Evergreen",
+    "hex": "4B574F",
+    "released": "2023-09-14",
+    "key": "Evergreen"
+   },
+   {
+    "name": "Mulberry",
+    "hex": "734856",
+    "released": "2023-09-14",
+    "key": "Mulberry"
+   },
+   {
+    "name": "Pacific Blue",
+    "hex": "365264",
+    "released": "2023-09-14",
+    "key": "Pacific Blue"
+   },
+   {
+    "name": "Taupe",
+    "hex": "957963",
+    "released": "2023-09-14",
+    "key": "Taupe"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "iPhone 15 Pro FineWoven Case with MagSafe",
@@ -721,6 +891,38 @@
    "A3135"
   ],
   "released": "2023-09-14",
+  "colors": [
+   {
+    "name": "Black",
+    "hex": "4F4F53",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Evergreen",
+    "hex": "4B574F",
+    "released": "2023-09-14",
+    "key": "Evergreen"
+   },
+   {
+    "name": "Mulberry",
+    "hex": "734856",
+    "released": "2023-09-14",
+    "key": "Mulberry"
+   },
+   {
+    "name": "Pacific Blue",
+    "hex": "365264",
+    "released": "2023-09-14",
+    "key": "Pacific Blue"
+   },
+   {
+    "name": "Taupe",
+    "hex": "957963",
+    "released": "2023-09-14",
+    "key": "Taupe"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "iPhone 15 Pro Max FineWoven Case with MagSafe",
@@ -735,6 +937,80 @@
   "released": [
    "2023-09-14",
    "2024-03-06"
+  ],
+  "colors": [
+   {
+    "name": "Light Blue",
+    "hex": "ADC5D2",
+    "released": "2024-03-06",
+    "key": "Light Blue"
+   },
+   {
+    "name": "Pink",
+    "hex": "FF8090",
+    "released": "2024-03-06",
+    "key": "Pink"
+   },
+   {
+    "name": "Soft Mint",
+    "hex": "E1ECDD",
+    "released": "2024-03-06",
+    "key": "Soft Mint"
+   },
+   {
+    "name": "Sunshine",
+    "hex": "FFC45B",
+    "released": "2024-03-06",
+    "key": "Sunshine"
+   },
+   {
+    "name": "Black",
+    "hex": "323434",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Clay",
+    "hex": "8C8378",
+    "released": "2023-09-14",
+    "key": "Clay"
+   },
+   {
+    "name": "Cypress",
+    "hex": "616F60",
+    "released": "2023-09-14",
+    "key": "Cypress"
+   },
+   {
+    "name": "Guava",
+    "hex": "FF6F6D",
+    "released": "2023-09-14",
+    "key": "Guava"
+   },
+   {
+    "name": "Light Pink",
+    "hex": "FCE8E4",
+    "released": "2023-09-14",
+    "key": "Light Pink"
+   },
+   {
+    "name": "Orange Sorbet",
+    "hex": "FFA97B",
+    "released": "2023-09-14",
+    "key": "Orange Sorbet"
+   },
+   {
+    "name": "Storm Blue",
+    "hex": "414C58",
+    "released": "2023-09-14",
+    "key": "Storm Blue"
+   },
+   {
+    "name": "Winter Blue",
+    "hex": "728FAF",
+    "released": "2023-09-14",
+    "key": "Winter Blue"
+   }
   ],
   "board": [],
   "identifier": [],
@@ -751,6 +1027,80 @@
    "2023-09-14",
    "2024-03-06"
   ],
+  "colors": [
+   {
+    "name": "Light Blue",
+    "hex": "ADC5D2",
+    "released": "2024-03-06",
+    "key": "Light Blue"
+   },
+   {
+    "name": "Pink",
+    "hex": "FF8090",
+    "released": "2024-03-06",
+    "key": "Pink"
+   },
+   {
+    "name": "Soft Mint",
+    "hex": "E1ECDD",
+    "released": "2024-03-06",
+    "key": "Soft Mint"
+   },
+   {
+    "name": "Sunshine",
+    "hex": "FFC45B",
+    "released": "2024-03-06",
+    "key": "Sunshine"
+   },
+   {
+    "name": "Black",
+    "hex": "323434",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Clay",
+    "hex": "8C8378",
+    "released": "2023-09-14",
+    "key": "Clay"
+   },
+   {
+    "name": "Cypress",
+    "hex": "616F60",
+    "released": "2023-09-14",
+    "key": "Cypress"
+   },
+   {
+    "name": "Guava",
+    "hex": "FF6F6D",
+    "released": "2023-09-14",
+    "key": "Guava"
+   },
+   {
+    "name": "Light Pink",
+    "hex": "FCE8E4",
+    "released": "2023-09-14",
+    "key": "Light Pink"
+   },
+   {
+    "name": "Orange Sorbet",
+    "hex": "FFA97B",
+    "released": "2023-09-14",
+    "key": "Orange Sorbet"
+   },
+   {
+    "name": "Storm Blue",
+    "hex": "414C58",
+    "released": "2023-09-14",
+    "key": "Storm Blue"
+   },
+   {
+    "name": "Winter Blue",
+    "hex": "728FAF",
+    "released": "2023-09-14",
+    "key": "Winter Blue"
+   }
+  ],
   "board": [],
   "identifier": [],
   "key": "iPhone 15 Pro Silicone Case with MagSafe",
@@ -765,6 +1115,80 @@
   "released": [
    "2023-09-14",
    "2024-03-06"
+  ],
+  "colors": [
+   {
+    "name": "Light Blue",
+    "hex": "ADC5D2",
+    "released": "2024-03-06",
+    "key": "Light Blue"
+   },
+   {
+    "name": "Pink",
+    "hex": "FF8090",
+    "released": "2024-03-06",
+    "key": "Pink"
+   },
+   {
+    "name": "Soft Mint",
+    "hex": "E1ECDD",
+    "released": "2024-03-06",
+    "key": "Soft Mint"
+   },
+   {
+    "name": "Sunshine",
+    "hex": "FFC45B",
+    "released": "2024-03-06",
+    "key": "Sunshine"
+   },
+   {
+    "name": "Black",
+    "hex": "323434",
+    "released": "2023-09-14",
+    "key": "Black"
+   },
+   {
+    "name": "Clay",
+    "hex": "8C8378",
+    "released": "2023-09-14",
+    "key": "Clay"
+   },
+   {
+    "name": "Cypress",
+    "hex": "616F60",
+    "released": "2023-09-14",
+    "key": "Cypress"
+   },
+   {
+    "name": "Guava",
+    "hex": "FF6F6D",
+    "released": "2023-09-14",
+    "key": "Guava"
+   },
+   {
+    "name": "Light Pink",
+    "hex": "FCE8E4",
+    "released": "2023-09-14",
+    "key": "Light Pink"
+   },
+   {
+    "name": "Orange Sorbet",
+    "hex": "FFA97B",
+    "released": "2023-09-14",
+    "key": "Orange Sorbet"
+   },
+   {
+    "name": "Storm Blue",
+    "hex": "414C58",
+    "released": "2023-09-14",
+    "key": "Storm Blue"
+   },
+   {
+    "name": "Winter Blue",
+    "hex": "728FAF",
+    "released": "2023-09-14",
+    "key": "Winter Blue"
+   }
   ],
   "board": [],
   "identifier": [],
