@@ -35292,6 +35292,7 @@
  },
  {
   "name": "Halo 4: King of the Hill Fueled by Mountain Dew",
+  "key": "Halo 4 King of the Hill Fueled by Mountain Dew",
   "type": "Software",
   "released": "2012-10-31",
   "appLink": {
@@ -35301,8 +35302,7 @@
   "model": [],
   "board": [],
   "identifier": [],
-  "key": "Halo 4: King of the Hill Fueled by Mountain Dew",
-  "imageKey": "Halo 4: King of the Hill Fueled by Mountain Dew"
+  "imageKey": "Halo 4 King of the Hill Fueled by Mountain Dew"
  },
  {
   "name": "Hands",
@@ -35968,6 +35968,7 @@
  },
  {
   "name": "NBA: King of the Court 2",
+  "key": "NBA King of the Court 2",
   "type": "Software",
   "released": "2012-10-30",
   "appLink": {
@@ -35977,11 +35978,11 @@
   "model": [],
   "board": [],
   "identifier": [],
-  "key": "NBA: King of the Court 2",
-  "imageKey": "NBA: King of the Court 2"
+  "imageKey": "NBA King of the Court 2"
  },
  {
   "name": "NBA: King of the Court",
+  "key": "NBA King of the Court",
   "type": "Software",
   "released": "2011-12-01",
   "appLink": {
@@ -35991,8 +35992,7 @@
   "model": [],
   "board": [],
   "identifier": [],
-  "key": "NBA: King of the Court",
-  "imageKey": "NBA: King of the Court"
+  "imageKey": "NBA King of the Court"
  },
  {
   "name": "News Previewer",
@@ -36128,6 +36128,7 @@
  },
  {
   "name": "Paranormal Activity: Sanctuary",
+  "key": "Paranormal Activity Sanctuary",
   "type": "Software",
   "released": "2011-01-27",
   "appLink": {
@@ -36137,8 +36138,7 @@
   "model": [],
   "board": [],
   "identifier": [],
-  "key": "Paranormal Activity: Sanctuary",
-  "imageKey": "Paranormal Activity: Sanctuary"
+  "imageKey": "Paranormal Activity Sanctuary"
  },
  {
   "name": "Pass Designer",
