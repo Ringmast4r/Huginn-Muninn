@@ -589,6 +589,7 @@ identifier,name,type,soc,arch,released,discontinued,boards,models,appledb_key
 "afw2,4",AirTag (2nd generation),AirTag,,,2026-01-28,,B589AP,A2937,"afw2,4"
 "chg1,1",MagSafe Charger (1m),Power,,,2024-09-11,,B393AP,A2580,"chg1,1-1m"
 "chg1,1",MagSafe Charger (2m),Power,,,2024-09-11,,B393AP,A3250,"chg1,1-2m"
+"chg1,2",Apple Watch Magnetic Fast Charger to USB-C Cable (1 m),Power,,,2026-09-11,,B2037AP,A3277,"chg1,2"
 "iAccy1,1",Lightning Digital AV Adapter,Adapters,Samsung S5L8747,,2012-10-23,,B137AP,A1438,"iAccy1,1"
 "iAccy1,2",Lightning to VGA Adapter,Adapters,Samsung S5L8747,,2012-10-23,,B165AP,A1439,"iAccy1,2"
 "iBridge1,1",T1,iBridge,T1,armv7,2016-11-12,2018-07-12,X619AP,,"iBridge1,1"
