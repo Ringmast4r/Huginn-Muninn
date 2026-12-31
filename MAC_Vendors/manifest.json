@@ -1,7 +1,7 @@
 {
  "table": "mac_vendor",
- "fingerbank_generated_on": 1798599725,
- "rows": 10497443,
+ "fingerbank_generated_on": 1798686164,
+ "rows": 10497554,
  "files": [
   {
    "file": "json/mac_vendor.part-00000000-00399999.json",
@@ -837,35 +837,35 @@
   },
   {
    "file": "json/mac_vendor.part-10400000-10799999.json",
-   "rows": 215097,
-   "bytes": 29898486,
-   "sha256": "71ec84a26322f1666c9e19a6064ca58442a52a032bc08dd00679d4a1f1f9c237",
+   "rows": 215208,
+   "bytes": 29913915,
+   "sha256": "1f0bb71a6b799d11b621169b920f9ffba5831eb9b035a6c4bc00bd7b726a401b",
    "first_id": 10400000,
-   "last_id": 10615096
+   "last_id": 10615207
   },
   {
    "file": "csv/mac_vendor.part-10400000-10799999.csv",
-   "rows": 215097,
-   "bytes": 18068182,
-   "sha256": "595c0d9a6757d6b73575309e6dcd7b5841e6b608cd158643c619ad49b95291ec",
+   "rows": 215208,
+   "bytes": 18077506,
+   "sha256": "d3f4e11676ddb0a232d168bafb51896268136de919b95f85a6f75b28fa8082ad",
    "first_id": 10400000,
-   "last_id": 10615096
+   "last_id": 10615207
   },
   {
    "file": "sqlite/mac_vendor.part-10400000-10799999.db",
-   "rows": 215097,
-   "bytes": 21962752,
-   "sha256": "d18884b1244c34d1cb57449d3ebddcf8a6550bf9d33dcc392a28d2e6da12cb48",
+   "rows": 215208,
+   "bytes": 21975040,
+   "sha256": "e7d69956bd6a08f3f934362b3bedaae0b4afd08d59aefc53743f1235a3856c0c",
    "first_id": 10400000,
-   "last_id": 10615096
+   "last_id": 10615207
   },
   {
    "file": "parquet/mac_vendor.part-10400000-10799999.parquet",
-   "rows": 215097,
-   "bytes": 6819342,
-   "sha256": "12677016d95e238c1e9e386727ad91f905300d9b743747bed9704e0531f30e59",
+   "rows": 215208,
+   "bytes": 6822928,
+   "sha256": "0ba73bc2511fdc550493ec1dc8c43f09932be0fedd8d7819e6340a335ab7f0d8",
    "first_id": 10400000,
-   "last_id": 10615096
+   "last_id": 10615207
   }
  ]
 }
